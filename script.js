@@ -8,7 +8,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const closeCardBtn = document.getElementById("closeCardBtn");
   const promoCard = document.getElementById("promoCard");
 
-  function setDrawerState(isOpen) {
+  /** @param {boolean} isOpen */
+  function setDrawerState(isOpen = false) {
     if (!sideDrawer || !drawerBackdrop) return;
     sideDrawer.classList.toggle("is-open", isOpen);
     drawerBackdrop.classList.toggle("is-open", isOpen);
