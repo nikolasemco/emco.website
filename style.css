@@ -153,12 +153,138 @@ body {
   max-width: 540px;
 }
 
+.contact-actions {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.contact-phone {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  padding-bottom: 4px;
+}
+
+.contact-wa {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.site-footer {
+  background-color: #02081a;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 56px 24px 120px;
+  color: #ffffff;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  max-width: 720px;
+}
+
+.footer-copy {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.footer-heading {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.footer-lang {
+  display: flex;
+  gap: 20px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.footer-lang .active {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer-lang a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 44px;
+}
+
+.footer-socials a {
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #02081a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-socials a:hover {
+  transform: translateY(-2px);
+  opacity: 0.88;
+}
+
+.footer-socials svg {
+  width: 17px;
+  height: 17px;
+  max-width: 17px;
+  max-height: 17px;
+  display: block;
+  fill: currentColor;
+}
+
 .promo-card {
   position: fixed;
   left: 16px;
   right: 16px;
   bottom: 16px;
-  padding: 20px 18px 18px;
+  padding: 34px 18px 18px;
   background: rgba(12, 16, 28, 0.94);
   border: 1px solid rgba(255, 255, 255, 0.22);
   backdrop-filter: blur(10px);
@@ -171,8 +297,10 @@ body {
 
 .close-card {
   position: absolute;
-  top: 8px;
-  right: 12px;
+  top: 6px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
   background: none;
   border: none;
   color: #ffffff;
