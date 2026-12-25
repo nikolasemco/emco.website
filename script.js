@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
     sideDrawer.classList.toggle("is-open", isOpen);
     drawerBackdrop.classList.toggle("is-open", isOpen);
     sideDrawer.setAttribute("aria-hidden", String(!isOpen));
+    document.body.style.overflow = isOpen ? "hidden" : "";
   }
 
   openMenuBtn?.addEventListener("click", () => setDrawerState(true));
