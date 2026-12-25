@@ -82,7 +82,7 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 96px 24px 150px;
+  padding: 96px 24px 156px;
   background: url("assets/bg.jpg") center / cover no-repeat;
 }
 
@@ -197,7 +197,7 @@ body {
 .site-footer {
   background-color: #02081a;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 56px 24px 120px;
+  padding: 56px 24px 124px;
   color: #ffffff;
 }
 
@@ -311,9 +311,10 @@ body {
   left: 16px;
   right: 16px;
   bottom: 16px;
-  padding: 34px 18px 18px;
-  background: rgba(12, 16, 28, 0.94);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 14px 14px 12px;
+  background: rgba(15, 17, 22, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(10px);
   z-index: 25;
 }
@@ -322,30 +323,46 @@ body {
   display: none;
 }
 
+.promo-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
 .close-card {
-  position: absolute;
-  top: 6px;
-  right: 10px;
-  width: 28px;
-  height: 28px;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
   background: none;
   border: none;
   color: #ffffff;
-  font-size: 22px;
+  font-size: 20px;
   line-height: 1;
   cursor: pointer;
+}
+
+.card-text {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
 }
 
 .card-cta {
   display: block;
   width: 100%;
-  padding: 12px 16px;
+  padding: 10px 14px;
   text-align: center;
   text-decoration: none;
   color: #ffffff;
-  font-size: 12px;
-  letter-spacing: 0.22em;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
   border: 1px solid rgba(255, 255, 255, 0.65);
+  background: rgba(255, 255, 255, 0.02);
 }
 
 .side-drawer {
